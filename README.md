@@ -92,7 +92,7 @@ c:\Kunal\Flasly\
 ## 🤝 Contributing
 
 Contributions, issues, and feature requests are welcome!
-Feel free to check the [issues page](https://github.com/your-username/flasly/issues) if you want to contribute.
+Feel free to check the [issues page](https://github.com/kunal-shetty/Flashly/issues) if you want to contribute.
 
 ## 📝 License
 
